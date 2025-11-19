@@ -1,0 +1,36 @@
+### GET all products
+GET http://localhost:8000/api/products
+Accept: application/json
+
+### Create product
+POST http://localhost:8000/api/products
+Content-Type: application/json
+
+{
+  "name": "Product A",
+  "price": 10000,
+  "stock": 10
+}
+
+### Update product
+PUT http://localhost:8000/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Product A Updated",
+  "price": 12000,
+  "stock": 15
+}
+
+### Delete product
+DELETE http://localhost:8000/api/products/1
+Accept: application/json
+
+### Create transaction
+POST http://localhost:8000/api/transactions
+Content-Type: application/json
+
+{
+  "product_id": 1,
+  "quantity": 2
+}
